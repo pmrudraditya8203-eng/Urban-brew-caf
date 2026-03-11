@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Urban Brew Café</title>
+
+<style>
+:root{
+--main:#c58b4e;
+--bg:#111;
+--card:#1d1d1d;
+--text:#fff;
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+scroll-behavior:smooth;
+}
+
+body{
+background:var(--bg);
+color:var(--text);
+}
+
+/* NAVBAR */
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px;
+background:black;
+position:sticky;
+top:0;
+z-index:100;
+}
+
+nav h1{
+color:var(--main);
+}
+
+nav a{
+color:white;
+margin-left:20px;
+text-decoration:none;
+font-weight:bold;
+}
+
+/* HERO */
+.hero{
+height:90vh;
+background:url("https://images.pexels.com/photos/261434/pexels-photo-261434.jpeg") center/cover;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+flex-direction:column;
+}
+
+.hero h2{
+font-size:55px;
+background:linear-gradient(45deg,#fff,var(--main));
+-webkit-background-clip:text;
+color:transparent;
+}
+
+.hero button{
+margin-top:20px;
+padding:14px 28px;
+border:none;
+background:var(--main);
+color:white;
+font-size:16px;
+border-radius:30px;
+cursor:pointer;
+}
+
+/* ABOUT */
+.about{
+display:flex;
+flex-wrap:wrap;
+padding:80px 10%;
+align-items:center;
+gap:40px;
+}
+
+.about img{
+width:400px;
+border-radius:10px;
+}
+
+.about-text{
+max-width:500px;
+line-height:1.7;
+}
+
+/* MENU */
+.menu{
+padding:80px 10%;
+text-align:center;
+}
+
+.menu h2{
+color:var(--main);
+margin-bottom:40px;
+font-size:40px;
+}
+
+.menu-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+gap:30px;
+}
+
+.card{
+background:var(--card);
+border-radius:10px;
+overflow:hidden;
+transition:0.4s;
+}
+
+.card:hover{
+transform:scale(1.05);
+}
+
+.card img{
+width:100%;
+height:200px;
+object-fit:cover;
+}
+
+.card h3{
+margin:10px;
+}
+
+.price{
+color:var(--main);
+margin-bottom:10px;
+}
+
+/* GALLERY */
+.gallery{
+padding:80px 10%;
+text-align:center;
+}
+
+.gallery-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.gallery img{
+width:100%;
+border-radius:10px;
+transition:0.4s;
+}
+
+.gallery img:hover{
+transform:scale(1.05);
+}
+
+/* LOCATION */
+.location{
+padding:80px 10%;
+text-align:center;
+}
+
+.location h2{
+color:var(--main);
+font-size:38px;
+margin-bottom:40px;
+}
+
+.location-box{
+display:flex;
+flex-wrap:wrap;
+gap:40px;
+align-items:center;
+justify-content:center;
+}
+
+.location-text{
+max-width:300px;
+line-height:1.8;
+}
+
+.map{
+width:400px;
+max-width:100%;
+border-radius:10px;
+overflow:hidden;
+}
+
+/* TESTIMONIAL */
+.testimonial{
+padding:80px;
+text-align:center;
+background:#000;
+}
+
+/* FOOTER */
+footer{
+text-align:center;
+padding:30px;
+background:black;
+}
+
+/* WHATSAPP */
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:white;
+padding:15px;
+border-radius:50%;
+font-size:24px;
+text-decoration:none;
+}
+
+/* BACK TO TOP */
+.top{
+position:fixed;
+bottom:80px;
+right:20px;
+background:var(--main);
+color:white;
+padding:10px 15px;
+border-radius:5px;
+text-decoration:none;
+}
+
+/* THEME SWITCHER */
+.theme{
+position:fixed;
+top:120px;
+right:10px;
+display:flex;
+flex-direction:column;
+gap:10px;
+}
+
+.theme button{
+border:none;
+padding:10px;
+border-radius:50%;
+cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<h1>Urban Brew</h1>
+<div>
+<a href="#">Home</a>
+<a href="#menu">Menu</a>
+<a href="#gallery">Gallery</a>
+<a href="#about">About</a>
+<a href="#location">Location</a>
+</div>
+</nav>
+
+<section class="hero">
+<h2>Legendary Coffee Experience</h2>
+<button>Explore Menu</button>
+</section>
+
+<section class="about" id="about">
+<img src="https://images.pexels.com/photos/2396220/pexels-photo-2396220.jpeg">
+<div class="about-text">
+<h2>Our Story</h2>
+<p>
+At Urban Brew Café we believe coffee is more than just a drink.
+It is an experience, a moment of relaxation, and a spark of creativity.
+Our beans are carefully sourced from premium farms and roasted with passion
+to deliver the perfect aroma and taste.
+</p>
+</div>
+</section>
+
+<section class="menu" id="menu">
+<h2>Our Menu</h2>
+<div class="menu-grid">
+
+<div class="card">
+<img src="https://images.pexels.com/photos/312418/pexels-photo-312418.jpeg">
+<h3>Espresso</h3>
+<div class="price">₹120</div>
+</div>
+
+<div class="card">
+<img src="https://images.pexels.com/photos/7688357/pexels-photo-7688357.jpeg">
+<h3>Cappuccino</h3>
+<div class="price">₹160</div>
+</div>
+
+<div class="card">
+<img src="https://images.pexels.com/photos/4828353/pexels-photo-4828353.jpeg">
+<h3>Latte</h3>
+<div class="price">₹170</div>
+</div>
+
+<div class="card">
+<img src="https://images.pexels.com/photos/827518/pexels-photo-827518.jpeg">
+<h3>Chocolate Cake</h3>
+<div class="price">₹190</div>
+</div>
+
+<div class="card">
+<img src="https://images.pexels.com/photos/3021250/pexels-photo-3021250.jpeg">
+<h3>Croissant</h3>
+<div class="price">₹140</div>
+</div>
+
+</div>
+</section>
+
+<section class="gallery" id="gallery">
+<h2>Gallery</h2>
+<div class="gallery-grid">
+<img src="https://images.pexels.com/photos/6810737/pexels-photo-6810737.jpeg">
+<img src="https://images.pexels.com/photos/15882841/pexels-photo-15882841.jpeg">
+<img src="https://images.pexels.com/photos/30478771/pexels-photo-30478771.jpeg">
+<img src="https://images.pexels.com/photos/31484077/pexels-photo-31484077.jpeg">
+</div>
+</section>
+
+<section class="location" id="location">
+<h2>Visit Us</h2>
+<div class="location-box">
+
+<div class="location-text">
+<h3>Urban Brew Café</h3>
+<p>XYZ Street</p>
+<p>Bhubaneswar, Odisha</p>
+<p>India</p>
+<p>Open: 8AM – 10PM</p>
+<p>Phone: +91 98765 43210</p>
+</div>
+
+<div class="map">
+<iframe 
+src="https://maps.google.com/maps?q=Bhubaneswar&t=&z=13&ie=UTF8&iwloc=&output=embed"
+width="100%" 
+height="300"
+style="border:0;">
+</iframe>
+</div>
+
+</div>
+</section>
+
+<section class="testimonial">
+<h2>What Customers Say</h2>
+<p>"Best coffee place in the city. Amazing vibe and fantastic drinks!"</p>
+</section>
+
+<footer>
+<p>© 2026 Urban Brew Café</p>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/">💬</a>
+<a class="top" href="#">↑</a>
+
+<div class="theme">
+<button onclick="theme('coffee')">☕</button>
+<button onclick="theme('green')">🌿</button>
+<button onclick="theme('dark')">🌙</button>
+<button onclick="theme('pink')">🌸</button>
+</div>
+
+<script>
+function theme(t){
+if(t=="coffee"){
+document.documentElement.style.setProperty('--main','#c58b4e')
+document.documentElement.style.setProperty('--bg','#111')
+document.documentElement.style.setProperty('--card','#1d1d1d')
+}
+
+if(t=="green"){
+document.documentElement.style.setProperty('--main','#2ecc71')
+document.documentElement.style.setProperty('--bg','#0f1a14')
+document.documentElement.style.setProperty('--card','#1d2a22')
+}
+
+if(t=="dark"){
+document.documentElement.style.setProperty('--main','#ffd700')
+document.documentElement.style.setProperty('--bg','#050505')
+document.documentElement.style.setProperty('--card','#111')
+}
+
+if(t=="pink"){
+document.documentElement.style.setProperty('--main','#ff4fa3')
+document.documentElement.style.setProperty('--bg','#1a0010')
+document.documentElement.style.setProperty('--card','#330022')
+}
+}
+</script>
+
+</body>
+</html>
